@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Bt 2</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #d8c6bc; 
+      text-align: center;
+      margin-top: 50px;
+    }
+    #colorInput {
+      padding: 8px;
+      width: 150px;
+      border: 1px solid #ccc;
+      border-radius: 3px 0 0 3px;
+    }
+    #applyBtn {
+      padding: 8px 12px;
+      background-color: #1e3d59;
+      color: white;
+      border: none;
+      border-radius: 0 3px 3px 0;
+      cursor: pointer;
+    }
+    #applyBtn:hover {
+      background-color: #305b7a;
+    }
+  </style>
+</head>
+<body>
+
+  <h3>Bài tập 2</h3>
+  <p>Vui Lòng hãy Nhập màu</p>
+
+  <input id="colorInput" type="text" placeholder="Nhập màu...">
+  <button id="applyBtn" onclick="doiMauNen()">Áp dụng</button>
+
+  <script>
+    function doiMauNen() {
+      let mau = document.getElementById("colorInput").value;
+      if (mau.trim() === "") {
+        alert("Vui lòng nhập màu!");
+      } else {
+        document.body.style.backgroundColor = mau;
+      }
+    }
+  </script>
+
+</body>
+</html>
